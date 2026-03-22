@@ -1,0 +1,2 @@
+STREAM API CUSTOM SEQUENCE LOG
+===============================
